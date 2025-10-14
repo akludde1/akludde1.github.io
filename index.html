@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate" />
+<meta http-equiv="Pragma" content="no-cache" />
+<meta http-equiv="Expires" content="0" />
+<title>Multiple SMP — Staff Application</title>
+
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<div class="container">
+
+   <!-- Logo -->
+<div style="text-align:center; margin-bottom:15px;">
+  <img src="images/logo.png" alt="MultipleSMP Logo" style="width:400px; height:auto;">
+</div>
+
+
+  <h1>MultipleSMP Staff Application</h1>
+  <p>Join our Discord to be accepted: 
+    <a href="https://discord.multiplesmp.net" target="_blank">discord.multiplesmp.net</a>
+  </p>
+
+  <form id="staffForm">
+
+    <label>Discord Username *</label>
+    <input type="text" name="discord" placeholder="ExampleUser#1234" required>
+
+    <label>Minecraft Username *</label>
+    <input type="text" name="minecraft" placeholder="Steve_TheMiner" required>
+
+    <label>Role Applying For *</label>
+    <select name="role" id="roleSelect" required>
+      <option value="">Select Role</option>
+      <option value="Trainee">Trainee</option>
+      <option value="Dev">Developer</option>
+    </select>
+
+    <!-- Staff/Trainee Fields -->
+    <div id="commonFields">
+      <label>Do you have prior staff experience? *</label>
+      <textarea name="experience" required></textarea>
+
+      <label>Why do you want to be staff? *</label>
+      <textarea name="why" required></textarea>
+
+      <label>Availability *</label>
+      <input type="text" name="availability" required>
+
+      <label>Are you willing to follow server rules? *</label>
+      <select name="rules" required>
+        <option value="">Select</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+
+      <label>Give an example of teamwork *</label>
+      <textarea name="teamwork" required></textarea>
+
+      <label>Scenario: Player accused of cheating *</label>
+      <textarea name="conflict" required></textarea>
+
+      <label>Scenario: Toxic chat *</label>
+      <textarea name="toxic" required></textarea>
+
+      <label>Ideas to improve server *</label>
+      <textarea name="ideas" required></textarea>
+    </div>
+
+    <!-- Trainee Only -->
+    <div id="traineeFields" class="hidden">
+      <label>Are you applying for Java or Bedrock? *</label>
+      <select name="platform">
+        <option value="">Select</option>
+        <option>Java</option>
+        <option>Bedrock</option>
+      </select>
+    </div>
+
+    <!-- Dev Only -->
+    <div id="devFields" class="hidden">
+      <label>How long have you been coding? *</label>
+      <input type="text" name="dev_experience" placeholder="e.g. 2 years, 6 months">
+
+      <label>What languages do you know? *</label>
+      <input type="text" name="languages" placeholder="e.g. Java, Kotlin, JavaScript">
+
+      <label>Do you have experience with plugin or mod development? *</label>
+      <select name="plugin_exp">
+        <option value="">Select</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+
+      <label>If yes, describe your projects:</label>
+      <textarea name="plugin_projects" placeholder="Plugins, mods, tools, etc."></textarea>
+
+      <label>What IDE or tools do you use?</label>
+      <input type="text" name="dev_tools" placeholder="IntelliJ IDEA, Gradle, Git">
+
+      <label>Are you familiar with GitHub or version control?</label>
+      <select name="git_exp">
+        <option value="">Select</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+
+      <label>What motivates you to join the dev team? *</label>
+      <textarea name="dev_motivation"></textarea>
+    </div>
+
+    <button type="submit">Submit Application</button>
+    <div class="status" id="status">Ready to submit.</div>
+  </form>
+</div>
+
+<script src="app.js?v=2" defer></script>
+</body>
+</html>
